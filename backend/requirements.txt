@@ -1,0 +1,20 @@
+# Web Framework
+flask
+flask-cors
+werkzeug
+
+# AI & LangChain Core
+langchain
+langchain-community
+langchain-huggingface
+langchain-core
+sentence-transformers
+
+# Key Dependencies with Version Constraints
+faiss-cpu==1.7.4
+numpy<2          # CRITICAL: For compatibility with the pinned faiss-cpu version
+
+# Other Utilities
+replicate==0.22.0
+requests==2.31.0
+python-dotenv==1.0.0
